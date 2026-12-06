@@ -3,7 +3,6 @@
 [![CI](https://github.com/luismpenholato/Microservices.Ecommerce/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/luismpenholato/Microservices.Ecommerce/actions/workflows/ci.yml)
 [![.NET](https://img.shields.io/badge/.NET-10.0-512BD4?logo=dotnet)](https://dotnet.microsoft.com/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
-[![GitHub Sponsors](https://img.shields.io/badge/Sponsor-luismpenholato-ea4aaa?logo=githubsponsors&logoColor=white)](https://github.com/sponsors/luismpenholato)
 
 A .NET e-commerce **study / portfolio reference** covering authentication, catalog, basket, checkout and asynchronous order fulfillment. Run the APIs, workers and observability stack locally with Docker Compose.
 
@@ -299,4 +298,3 @@ Implemented features are documented above. Planned items (refresh tokens, asymme
 
 [MIT](LICENSE) — Copyright (c) 2026 Luis Penholato
 
-Optional support for open-source maintenance: [GitHub Sponsors](https://github.com/sponsors/luismpenholato).
